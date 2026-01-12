@@ -1,0 +1,1 @@
+// This hook is intentionally left empty. Session expiry is now handled by cookie expiry only. 
